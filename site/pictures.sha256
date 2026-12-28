@@ -669,7 +669,7 @@ c8433a9a0c0a996e8b3b010b19cd3078170ef1ae1700117c02b13249ab16fb3f  site/i/d/l/d/w
 6b190d9607ec09ad7bd2ff960da008e2e4736fde54f3197d491f9daf7a258cbd  site/i/d/l/g/applock-locked.webp
 824eb81683b96bb4f4c5ee8235d9e68741d734cd153463fcb54bdb6deb397ac4  site/i/d/l/g/applock-offer.webp
 7b3af459cea9601be06c79a8ebbec0e76ad933d000f7aae9710995674d42fa64  site/i/d/l/g/applock-why.webp
-fd859f1440fcd84cf0115b441581819d030260b8939e262afa143a8447fbf0da  site/i/d/l/g/auth-welcome.webp
+2470126f9737132d9e257ff82469b9cd2553a96ce3519b178ac809ebb6609605  site/i/d/l/g/auth-welcome.webp
 94584b25a1a7193a98019fabcc3f3bfd51ab54af6090c36641b45395f6d48274  site/i/d/l/g/block-confirm.webp
 217d02f778acde1ca9d25e9f28008174829fce26bad6ea8a7eecab5144c248ea  site/i/d/l/g/deal-detail.webp
 eb80bd92667108cbed2ea56879b7519a2f828a32bd6ec4f02fa6a002a31a5882  site/i/d/l/g/faceid.webp
@@ -1437,7 +1437,7 @@ a79cc07cb83871530c39d34ce2ee781921a0e37d7c138b90d535702097266edc  site/i/d/s/d/w
 38475b0b03c264436493b7cdbe611bfccfcf03db94070181d3d3c8b4956148e1  site/i/d/s/g/applock-locked.webp
 715a5fe5c336668abc8f28a93e1eeb2c23008cdd3f2e9dbdb07da17390d2c44d  site/i/d/s/g/applock-offer.webp
 144566ff34219fa3925c82cb7cae2d931dd9b72102706c38b0f4ffb56b8b4293  site/i/d/s/g/applock-why.webp
-d22074eb9d5429d5ead888de2f679e7447c6c89ec31e5b4802fa11e502a07976  site/i/d/s/g/auth-welcome.webp
+3ded3d43b57be52b2d1e1c2a041a9c16ddd0982b014c6ee6442c052560f517ad  site/i/d/s/g/auth-welcome.webp
 aa45e6e6f9e81ce27b445288002c31900e9a24188116d2bfe13f22e186df50cf  site/i/d/s/g/block-confirm.webp
 4060a17be27a2db3544b5072a315d8e0aa40e24504247abbd5adf005f93a47fc  site/i/d/s/g/deal-detail.webp
 8cdd4a8bc049642cab1b672019929b9970a56fe52150b31ff644a4a5be767bc1  site/i/d/s/g/faceid.webp
@@ -2779,7 +2779,7 @@ ab1046ab4af94f88a7f553f88d6e9ecdb6bd288c67e15d73ebc3e4f20b914dff  site/i/l/g/adm
 c37afecf22de6366db407605483a613ba022d8ec86984d557a129346258b5b1d  site/i/l/g/applock-why.webp
 4304ca9b9f2742858f292ca09355458cb746179fc8de358b56067c8551da8cd6  site/i/l/g/attendance-export.webp
 59649a72acaa4b04b9958bb391f1e38e8ccfdda01fe43d650ae6a53cdf345ee3  site/i/l/g/attendance-mine.webp
-0391b1227d93efe81cb4ee247994cf92f5eff4b703abbfd695ab4f6b9c8e745b  site/i/l/g/auth-welcome.webp
+9503d22e41900acec3cb2454b28998ef9ba703134cfb90ae557528bed6fc8a6c  site/i/l/g/auth-welcome.webp
 dcd607aae4291e619768c850dcb5683d23c758638b62bbf5f381a64929d59452  site/i/l/g/block-confirm.webp
 427b361cae136f1a8ba706334314d170a0c3d7317e8af11554fed39a78923b53  site/i/l/g/campus-today.webp
 9f10ab4d5da44fded9e383243e16d5cd4316578a833153d552e14868751358a5  site/i/l/g/card-scanned.webp
@@ -7696,7 +7696,7 @@ ff75cb7f7abe78018a4b0bd87bef886b7cf4ce96da46ba70e04f9898552efbef  site/i/s/g/app
 7cb1c42ec67d2c356ac33323397bb842ef16ab2df2bf947639bead1d3ff82e4d  site/i/s/g/applock-why.webp
 689e2e77171139f7c04dafc10b7b8570fe2401d3d4b5f81f9cdcd849f59d2b99  site/i/s/g/attendance-export.webp
 d380f122d07e199fdbfed4bec08e9b603cdc3ba5138c0728e24036c042de4257  site/i/s/g/attendance-mine.webp
-659a25f66febe49b7e502c23f82efa1e5be903af26da49c05c8e22fce0ff2c89  site/i/s/g/auth-welcome.webp
+f44c76640c408b8133e28f8678fd729bba3bf02c4c34e0b30ac3ea1d0f1aca40  site/i/s/g/auth-welcome.webp
 1b1e942b37d64efa4c4d355164da7405c238c2efc677a40abfb496abeb87f31e  site/i/s/g/block-confirm.webp
 83a851a2be1c0fb8a236b4366ea0814f2375465090cf78f9a2c1c1b9e96e853e  site/i/s/g/campus-today.webp
 c4c40b74c82852fba5e43db281edf27fe9c4c67c0cc5e3b2e1e069d32d9a1192  site/i/s/g/card-scanned.webp
