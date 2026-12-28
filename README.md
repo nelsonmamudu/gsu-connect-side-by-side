@@ -24,14 +24,30 @@ Run it locally: `cd site && python3 -m http.server 8000`, then open
 App codes: `w` WhatsApp, `t` Telegram, `h` Threads, `i` Instagram, `x` X, `f` Facebook,
 `g` GSU Connect, `d` The Door Book design.
 
+Columns, left to right: WhatsApp, Telegram, Threads, Instagram, X, Facebook, GSU Connect
+(pinned), The Door Book design (pinned). The first six and The Door Book design are
+reference columns and never change on their own. GSU Connect is the moving column: its
+screens are the `g/` files, named in `names`, and updated as the redesign lands.
+
+The Door Book design screens come from "GSU Connect - Design Atlas v4"
+(nelsonmamudu/Temp, `finalize-social-media-uiux.zip`): the app's own export (svg-free
+canvas capture of the 414 x 868 device frame) rendered with headless Chromium at 828 x
+1736, then converted to the two WebP sizes. Screen ids are the Door Book slugs
+(`docs/door-book` in nelsonmamudu/GSU-Connect, branch `arena/4b90f860-gsu-connect`).
+The tag on each group says what the current GSU Connect has: `Y` exact or shared old
+screen, `P` close old screen or an extension, `N` not in the app yet. Screens are placed
+under the chapter, topic and step they match by title and description.
+
 ## How the data works
 
 `data.json` has:
 
-- `cols`: the column list, in display order. Each entry is `{code, name, mine?, pin?, note?}`.
+- `cols`: the column list, in display order. Each entry is `{code, name, mine?, pin?}`.
   `mine: true` marks the one moving app column (GSU Connect, code `G`), whose screens come
   from `chapters[].topics[].g` and `data.names`. All other columns are reference columns.
-  `pin: true` keeps a column stuck to the right edge while the other columns scroll.
+  `pin: true` keeps a column stuck to the right edge while the other columns scroll; pinned
+  columns must come last in the list. The drawer has one tick per reference column; the
+  choice is saved in localStorage under `apps7`.
 - `chapters[].topics[]`: a topic has `r` (reference groups), `g` (GSU Connect screen ids)
   and `w` (steps).
   - `r[CODE]`: list of `{t, s, g}` groups. `t` is the group title, `s` is screen ids, `g`
