@@ -29,8 +29,11 @@ App codes: `w` WhatsApp, `t` Telegram, `h` Threads, `i` Instagram, `x` X, `f` Fa
 
 ## The page
 
-Each chapter is a list of topics; each topic is a numbered list of steps. A step shows
-one tile per column that has a screen for that step, so empty cells are simply not shown.
+Each chapter is a group of the Door Book mapping; each topic is a flow of that group, in the
+mapping's order; each step is one Door Book screen, in the design's own page order. A step shows
+one tile per column that has a screen for that step, so empty cells are simply not shown. The
+GSU Connect tile of a step is the app screen that step's design screen, so the capture and the
+design always sit side by side.
 The six apps and The Door Book design are reference columns and never change on their
 own. GSU Connect is the moving column, updated as the redesign lands.
 
@@ -45,6 +48,9 @@ own. GSU Connect is the moving column, updated as the redesign lands.
   otherwise.
 - Tap a screen: full-size viewer with the columns of that topic one tap away.
 - PDFs: both files open in the browser's own viewer.
+- `site/pdf/Design against the app.pdf` is the PDF the drawer links. When the comparison PDF in
+  nelsonmamudu/GSU-Connect is rebuilt, copy it over this file: the outline counts in
+  `data.json` are taken from that build (311 pages, 28 December 2026).
 
 Sources:
 
@@ -53,7 +59,11 @@ Sources:
   build at 375 and 320, light and dark" plates only the 375 light and 375 dark app phones
   are used; from single-capture pages the single phone. Design sheets that show several
   states on one card are never used as a screen. Screen ids are Door Book slugs, so each
-  capture sits in the same topic and step as its design screen. 212 screens, 99 with dark.
+  capture sits in the same topic and step as its design screen. 215 screens, 101 with dark. 214 of them are the rows of that PDF that pair a design
+screen with an app screen, and the 215th is the p.626 deal page, captured as the second plate of
+the p.89 row. Each one was re-sourced from its own row: `paired-sources.json` in docs/flows names
+the file behind every capture, because the ids in the previous set were filled in file order and
+only six of them showed the screen their id claims.
 - The Door Book design (`d`): "GSU Connect - Design Atlas v4" (nelsonmamudu/Temp,
   `finalize-social-media-uiux.zip`), rendered with headless Chromium from the atlas
   exporter at 828 x 1736 in its light theme and in its dark theme, then cut to the two
@@ -119,3 +129,18 @@ Put the file in `site/pdf/` and add an entry to `pdfs` in `data.json`:
 ```
 
 It appears in the drawer under PDF documents and opens in the browser's PDF viewer.
+
+## Rebuilding the outline
+
+`docs/flows/` holds the outline's source: the master flow list of the six apps, the Door Book
+mapping of all 667 screens into 25 groups and 198 flows, and the capture provenance. The whole
+`data.json` outline is rebuilt from them:
+
+```
+python3 docs/flows/build-outline.py --site site --src docs/flows --write
+```
+
+It prints what it placed — screens, flows, steps, captures — and refuses to write if a screen it
+shows has no image file or no reference group to carry its tag. `docs/flows/data-before.json` is
+the outline it replaced: the six apps' 4,035 screens, their flow names and their GSU tags come
+from there, and each step's app screens stay with the design screen they were shown beside.

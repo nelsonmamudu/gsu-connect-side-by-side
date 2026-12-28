@@ -1,0 +1,1740 @@
+# MASTER FLOWS (six iOS apps)
+
+GROUP Onboarding
+- Completing account setup
+- Creating an account
+  - Adding a bio
+  - Adding gender & pronouns
+  - Uploading a profile picture
+- Editing a photo
+- Turning on phone number search
+- Uploading a profile picture
+
+GROUP Sign in
+- Resetting password
+
+GROUP Adding an account
+
+GROUP Home
+- Adding a new timeline
+- Adding an algorithm request
+- Changing app icon
+- Chats
+  - Calling a contact
+- Chatting with Meta AI
+  - Giving feedback
+- Commenting on a post
+  - Deleting a comment
+  - Editing a comment
+  - Liking a comment
+  - Replying to a comment
+- Communities
+  - Choosing a community flair
+  - Joining a community
+  - Joining a live chat
+- Favorites
+  - Adding a user to favorites
+  - Removing users from favorites
+- Following
+- Ghost posts
+- Group profile
+  - About (group)
+  - Events (group)
+  - Featured
+  - Joining a group
+  - Photos
+- Hiding a content
+- Hiding a post
+- Liking a post
+- Location
+- Marking a post as not interested
+- Notifications
+  - Accepting a follow request
+- Post a reel (green screen)
+- Post a story (collage)
+  - Changing a background
+- Post a story (template)
+- Post detail
+  - Copying a link
+  - Liking a post
+  - Post activity
+  - Publishing a video reaction
+  - Replying a post
+  - Reposting a post
+  - Saving a post to bookmarks
+  - Sharing a post
+  - User profile
+- Post information
+- Posting a reel
+  - Adding topics
+  - Drafts
+  - Editing a video (crop)
+  - Editing a video (playback speed)
+  - Editing a video (split)
+  - Enabling share to story
+  - Saving a draft
+- Posting a story
+  - Adding a filter & effect
+  - Adding a sticker (add yours)
+  - Adding a sticker (donate)
+  - Adding a sticker (link)
+  - Adding a sticker (photo)
+  - Adding a sticker (poll)
+  - Adding a sticker (question)
+  - Adding a sticker (tag)
+  - Adding a sticker (thoughts)
+  - Adding a sticker (time)
+  - Adding an alt text
+  - Adding text
+  - Changing music
+  - Saving a story
+  - Story settings
+- Publishing a post
+  - Add an event
+  - Adding a collaborator
+  - Adding a feeling
+  - Adding a filter (post)
+  - Adding a life update (travel)
+  - Adding a life update (work)
+  - Adding a location
+  - Adding a post to story
+  - Adding alt text
+  - Adding an audio (post)
+  - Adding an image
+  - Adding an overlay
+  - Adding multiple captions
+  - Adding music
+  - Boosting a post
+  - Changing photo ratio
+  - Changing post visibility settings
+  - Creating a poll
+  - Deleting a draft
+  - Editing a photo
+  - Post insights
+  - Removing a photo
+  - Reordering photos
+  - Saving a post as draft
+  - Scheduling a post
+  - Tagging a user
+- Publishing a reel
+  - Cropping a clip
+  - Drafts (reel)
+  - Editing a clip
+  - Generating captions
+  - Muting clips
+  - Recording a voiceover
+  - Reel templates
+  - Reordering clips
+  - Replacing a clip
+  - Splitting a clip
+- Publishing a story
+  - Adding a countdown
+  - Adding a frame
+  - Adding a hashtag
+  - Adding a link
+  - Adding a location (story)
+  - Adding a photo (story)
+  - Adding a photostrip
+  - Adding a poll (story)
+  - Adding a prompt
+  - Adding a question (story)
+  - Adding a reaction sticker
+  - Adding a sticker (story)
+  - Adding an audio (story)
+  - Adding an effect
+  - Adding an emoji slider
+  - Adding text
+  - Creating a collage
+  - Creating a cutout sticker
+  - Creating a list
+  - Drawing on a story
+  - Editing a story (create)
+  - Effect detail
+  - Recording a video
+  - Saving an effect
+  - Saving an effect to camera roll
+  - Searching a filter
+  - Selecting a filter (story)
+  - Tagging users (story)
+  - Taking a photo (boomerang)
+  - Taking a photo (grid)
+- Reacting to a post
+- Reconnecting to Space
+- Recording a reel
+  - Adding a green screen
+  - Adding a teleprompter
+  - Adding touch up effect
+  - Changing camera zoom
+  - Changing reel duration
+  - Changing teleprompter settings
+  - Downloading a clip
+  - Importing an audio
+  - Setting a recording limit
+- Recording a story
+  - Choosing an effect
+  - Recording a voiceover
+  - Trimming a video (story)
+- Reporting a post
+- Reposting a post
+  - Adding a thought
+- Saving a post to collection
+  - Adding a user to collection
+  - Creating a collection
+- Search
+  - Searching Threads
+- Searching Facebook
+  - Filtering & sorting places
+- Sending a post
+- Sharing a post
+- Snoozing topics
+- Starting a live
+  - Accepting a request
+  - Adding a moderator
+  - Adding a picture
+  - Completing a live
+  - Live videos
+  - Pinning a comment
+  - Showing a question
+  - Waving at a viewer
+- Story
+  - Activity
+  - Adding a story to highlight
+  - Spotlighting a story
+- Story preview
+- Tagged users
+- Thread detail
+  - Commenting on a thread
+  - Copying thread link
+  - Image detail
+  - Liking a thread
+  - Marking a thread as interested
+  - Post activity
+  - Publish to Instagram story
+  - Quoting a thread
+  - Reporting a thread
+  - Reposting a thread
+  - Reposting a thread (markup)
+  - Sharing a thread
+  - Sorting comments
+  - Turning on notifications
+  - User profile
+- User profile
+  - About this account
+  - Following & followers
+  - Following a creator
+  - Following a user
+  - Highlight
+  - Inviting friends to a page
+  - Reporting a page
+  - Restricting a user
+  - Shared activity
+  - Subscribing to a page
+  - Turning on user notifications
+- Watching a live
+  - Commenting on a live
+  - Joining a live
+  - Liking a question
+  - Reacting to a live
+  - Sending a question
+- Watching a story
+  - Commenting on a story
+- Watching stories
+  - Commenting on a story
+  - Liking a story
+  - Replying to a story (emoji slider)
+  - Replying to a story (messages)
+  - Replying to a story (questions)
+  - Replying to a story (reaction)
+  - Replying to a story (vote)
+
+GROUP Publishing
+- Adding a community
+- Adding a location
+- Adding a music
+  - Listening to a music
+- Adding a quote
+- Adding a sticker
+- Adding AI label
+- Adding an alt text
+- Boost a post
+- Changing notifications settings
+- Changing post settings
+- Changing reply settings
+- Chatting with Meta AI
+  - Chatting with Meta AI (photo)
+  - Giving feedback
+  - Muting Meta AI
+- Completing a live stream
+  - Adding a location (live stream)
+  - Broadcast detail
+  - Commenting a live stream
+  - Deleting a broadcast
+  - Draw on a livestream
+  - Editing a broadcast
+  - Playing a broadcast
+  - Replying to a comment
+  - Stats
+  - Switching to theater mode
+- Copying a link
+- Deleting a post
+- Drafts
+  - Deleting a draft
+- Editing a photo
+  - Adding a layout
+  - Adding a sticker (photo)
+  - Adding text
+  - Changing aspect ratio
+  - Changing background color
+  - Reordering images
+  - Splitting an image
+- Editing reply settings
+- Hidden replies
+- Hiding a reply
+- Hiding like count
+- Leaving a conversation
+- Marking a photo as spoiler
+- Muting a conversation
+- Pinning a post (profile)
+- Pinning a thread
+- Post activity (post)
+- Post insights
+  - Summary
+- Publishing a GIF
+- Publishing a photo
+  - Adding a location (photo)
+  - Editing a photo
+  - Tagging a people
+- Publishing a thread
+- Publishing a thread (ghost post)
+  - Ghost post information
+- Reposting a post with a quote
+- Saving a post as draft
+- Saving a thread
+- Scheduling a threads
+- Starting a Space (audio)
+  - Adding topics
+  - Adjust settings
+  - Choosing a voice transformer
+  - Choosing background music
+  - Editing start time
+  - Guests
+  - Inviting people to be a co-host
+  - Inviting people to Space
+  - Muting people
+  - Playing a soundboard
+  - Removing a person
+  - Reporting a Space
+  - Scheduling a Space
+  - Sending a reaction
+  - Starting a Space (video)
+  - Turning on captions
+  - Turning on mic
+- Tagging a people
+
+GROUP Stories & status
+- Adding a status (image)
+  - Tagging a user
+- Adding a status (layout)
+- Adding a status (music)
+  - Searching songs
+- Adding a status (text)
+- Adding a status (voice)
+- Browse channels
+- Following a channel
+
+GROUP Reels
+- Audio detail
+  - Linking Instagram to Spotify
+  - Trending audio
+- Changing playback speed
+- Chapters
+- Commenting on a reel
+- Create a sequence
+- Liking a reel
+- Playlist
+- Reporting a reel
+- Saving a reel
+- Sending a gift
+- Switching to fullscreen view
+
+GROUP Live audio & video
+- Joining a space
+  - Requesting as a speaker
+- Searching a Space
+- Turning on a reminder
+
+GROUP Chats
+- Adding an instant
+  - Adding a caption
+  - Your instants
+- Archiving a chat
+- Archiving chats
+  - Archived chats
+- Chatting in a group
+  - Adding an option
+  - Creating a poll (group)
+  - Group detail
+  - Inviting people
+  - Sending a location
+  - Voting in a poll
+- Chatting with a contact
+  - Chatting with a contact (link)
+  - Contact info
+  - Copying a message
+  - Creating a poll
+  - Creating an event
+  - Deleting a message
+  - Editing a message
+  - End-to-end encryption info
+  - Forwarding a message
+  - Message info
+  - Pinning a message
+  - Reacting to a message
+  - Replying to a message
+  - Scanning a document
+  - Sending a contact
+  - Sending a document
+  - Sending a location
+  - Sending a photo (view once)
+  - Sending a sticker
+  - Sending a voice note
+  - Sending photos
+  - Starring a message
+- Chatting with a user
+  - Adding a sticker
+  - Adding a user
+  - Calling a user
+  - Copying a message
+  - Creating a sticker (cutouts)
+  - Creating AI stickers
+  - Creating an image with AI
+  - Deleting messages
+  - Editing a message
+  - Forwarding a message
+  - Pinning a message
+  - Reacting to a message
+  - Replying to a message
+  - Requesting an inquiry
+  - Sending a drawing
+  - Sending a photo (camera)
+  - Sending a saved post
+  - Sending a sticker
+  - Sending an audio
+  - Sending photos
+  - Setting a music as theme
+  - Showing a translation
+  - Showing an edited message
+  - User detail
+  - Video calling a user
+- Chatting with Meta AI
+  - Giving feedback
+  - Switching to incognito mode
+- Commenting on a note
+- Creating a broadcast message
+  - Changing list name
+- Creating a community
+  - Adding a group (community)
+  - Community info
+- Creating a contact
+- Creating a group
+  - Adding a profile picture (group)
+  - Group info
+  - Searching a picture (web)
+- Creating a group chat
+- Creating a group chat (link)
+  - Adding a group icon
+- Creating a new group
+  - Group detail
+- Deleting a chat
+- Filtering messages
+- Flagging messages
+- Locked chats
+  - Hiding locked chats
+  - Unlocking a chat
+- Map
+  - Enabling location
+  - Hide a place
+  - Liking a location
+  - Muting a location
+  - Requesting a location
+  - Saving a location (map)
+- Marking chat as unread
+- Message requests
+  - Accepting message requests
+  - Adding hidden words
+- Pinning a chat
+- Pinning a message
+- Posting a story
+  - Changing a photo layout
+  - View a story
+- Reacting to a note
+- Searching a user
+- Searching messages
+- Searching WhatsApp
+  - Searching WhatsApp (media type)
+- Selecting chats
+- Sending a message (X Chat)
+  - Creating a group
+  - Deleting a message
+  - Forwarding a message
+  - Message info
+  - Profile info
+  - Reacting to a message (X Chat)
+  - Recording an audio message
+  - Replying a message
+  - Sending a photo
+  - Sending a photo (camera)
+- Setting up X Chat
+- Sharing a note
+  - Adding a GIF (note)
+  - Adding a location (note)
+  - Adding a song
+  - Editing a note
+- Starting a new message
+  - Contact detail
+  - Copying a message
+  - Creating a checklist
+  - Deleting a message
+  - Forwarding a message
+  - Pinning a message
+  - Reacting to a message
+  - Recording a video
+  - Recording an audio
+  - Replying to a message
+  - Selecting a message
+  - Sending a contact
+  - Sending a file
+  - Sending a gift
+  - Sending a location
+  - Sending a picture
+  - Sending a picture (camera)
+  - Sending a sticker
+  - Sending an audio
+  - Wallet
+
+GROUP Calls
+- Calling a contact (video)
+  - Sharing screen
+  - Updating mic mode
+- Calling a contact (voice)
+  - Adding a participant
+- Chatting with Meta AI (voice)
+  - Chatting with Meta AI (keyboard)
+  - Turning off microphone (Meta AI)
+  - Updating voice settings
+- Clearing call history
+- Creating a call link
+- Creating a schedule call
+- Joining on going call
+
+GROUP Notifications
+- Notification settings
+  - Preferences
+  - Turning off quality filter
+
+GROUP Explore & Search
+- Changing algorithm preferences
+- News detail
+  - Posting news
+  - Reporting news
+- Searching Instagram
+- Searching X
+  - Filtering search results
+- Sports detail
+  - Match detail
+  - Pinning a timeline
+- Turning off explore location
+  - Selecting explore location
+- Watching a match
+  - Liking a player
+
+GROUP AI assistants
+- Chat history
+- Chatting with Grok
+  - Copying an answer
+  - Giving feedback
+- Chatting with Grok (audio input)
+  - Editing voice settings
+- Chatting with Grok (files)
+- Chatting with Grok (image)
+- Choosing AI model
+
+GROUP Friends & contacts
+- Adding a user
+- Blocking a user
+- Searching a contact
+- Searching a user
+- Sorting contacts
+
+GROUP Profile
+- About profile
+- About your account
+  - Choosing a region
+- Account
+  - Adding a passkey
+  - Adding an email address
+  - Deleting my account
+  - Enable two-step verification
+  - Enabling chat reports automatically
+  - Enabling security notifications
+- Add an account
+- Adding a banner
+- Adding an account
+- Broadcast messages
+  - Deleting a broadcast message
+- Changing a cover photo
+- Changing profile picture
+  - Adding instagram link
+  - Change phone number
+  - Editing profile
+- Chats (settings)
+  - Backing up chats
+  - Enabling private processing features
+  - Export chat (settings)
+  - Move chats to android
+  - Voice message transcripts
+- Connecting contacts
+- Creating a status
+- Dashboard
+  - Best practices
+  - Insights
+  - Monthly recap
+- Downloading a QR code
+- Editing profile
+  - Adding a link
+  - Adding a link (profile)
+  - Adding a location
+  - Adding pronouns
+  - Creating an avatar
+  - Editing bio
+  - Editing birth date
+  - Expanded bio
+  - Reordering grids
+  - Set up an action button
+  - Switching to a professional account
+  - Switching to Professional Account
+- Enabling notifications
+- Followers & following
+- Following accounts (set up)
+- Following topics (set up)
+- Help
+- Invite a friend
+- Linking a device
+  - Link with phone number
+- Lists
+  - Creating a custom list
+  - Deleting a list
+  - Reordering lists
+- Manage storage
+- Pinning a post
+- Privacy
+  - Changing profile photo settings
+- Profile insights
+- QR code
+- Reordering communities
+- Searching posts
+- Setting up profile
+  - Adding a profile picture
+- Settings
+  - Account status
+  - Content preferences
+  - Logging out
+  - Manage account
+  - Pause notifications
+  - Privacy
+  - Reporting a problem
+  - Time management
+- Share a profile
+  - Adding a photo
+  - Scan a QR
+- Story detail
+- Subscribe to WhatsApp plus
+  - Benefit detail
+- Subscriptions (Meta One)
+
+GROUP Communities
+- Community detail
+  - Adding a community to profile spotlight
+  - Joining a community
+  - Leaving a community
+  - Searching members
+- Creating a community
+  - Admin tools
+  - Choosing membership type
+  - Community post
+  - Inviting members
+  - Members (community)
+  - Publishing a community
+  - Setting up community profile
+  - Setting up rules
+- Searching communities
+- Sorting timeline
+- Unpinning a community
+
+GROUP Lists
+- Creating a list
+  - Adding a photo
+  - Editing a list
+- List detail
+  - Following a list
+  - Sorting posts
+- Searching a list
+- Suggested lists
+
+GROUP Saved & history
+- Bookmark list
+  - Deleting a folder
+- Creating a folder
+
+GROUP Money & payments
+- Activity
+  - Transaction detail
+- Adding an acount
+- Assets information
+- Depositing money
+  - Adding a card
+- Earnings
+- Hiding a balance
+- My account
+  - Account details
+  - Closing an account
+- Send money
+- Set up a direct deposit
+- Setting up X Money
+- Showing a QR code
+  - Scan a code
+- Transferring money
+- X Card
+  - ATMs location detail
+  - Editing a card
+  - Locking a card
+  - Ordering a card
+  - Showing card details
+- X Money settings
+  - Adding a recipient
+  - Personal information
+  - Security & privacy
+  - Turning off notifications
+  - Unlinking an account
+
+GROUP Subscriptions & plans
+- Analytics
+- Changing app icon
+- Customizing navigation
+- Manage subscription
+- Subscribing to X Premium
+
+GROUP Creator tools
+- Content rewards
+- Inspiration
+  - Filtering post
+- Subscription
+
+GROUP Menu & tools
+- Chatting with Meta AI
+- Creating a page
+  - Switching to personal profile
+- Creating an avatar
+- Events
+  - Creating an event
+  - Marking as interested & going
+- Groups
+  - Creating a new group
+- Logging out
+- Marketplace
+  - Filtering marketplace
+  - Product detail
+  - Selling
+- Playing a game
+- Saved
+  - Creating a new collection
+- Settings & privacy
+  - Customising shortcuts bar
+  - Deleting account
+  - Switching to dark mode
+
+GROUP Settings
+- Accessibility, display, and languages
+  - Display and sound
+- Account
+  - Account information
+  - Deactivating account
+  - Updating password
+- Account type & tools
+  - Adding a question
+- Accounts center
+  - Across profiles
+  - Ad preferences
+  - Manage accounts
+  - Meta Pay
+  - Password & security
+  - Profile & personal detail
+  - Subscription detail
+- Adding users to close friends
+- Appearance
+  - Changing an app icon
+  - Changing text size
+  - Switching to night mode
+- Chat folders
+  - Creating a folder
+- Chatting with support assistant
+- Data & storage
+  - Storage usage
+- Devices
+  - Linking to a desktop device
+- Editing profile
+  - Logging out
+- Enabling interaction limits
+- Insights (settings)
+- Instagram Plus
+- Inviting a user to teen accounts
+- Joining a waitlist
+- Logging out
+  - Removing a profile
+- My profile
+  - Creating a new album
+- My stars
+  - Affiliate programs
+- Power saving
+- Privacy & security
+  - Changing last seen & online settings
+- Privacy and safety
+  - Content you see
+- Recent calls
+- Saved
+- Saved messages
+- Security and account access
+  - Security
+- Setting a username
+- Stories archive
+- Subscribe to Meta Verified
+  - Set up a Meta Verified profile
+- Subscribing to Instagram Plus
+- Time management
+  - Enabling a daily limit
+  - Enabling sleep mode
+- Timeline
+  - Reordering home screen tabs
+- Turning on notifications
+- Your activity
+  - Comments
+  - Unliking posts
+
+GROUP Widgets & system
+
+# DOOR BOOK SCREENS BY FLOW
+
+GROUP Onboarding
+FLOW Onboarding > Launch
+  splash
+FLOW Onboarding > Welcome carousel
+  onb-1
+  onb-2
+  onb-3
+FLOW Onboarding > Get started
+  auth-welcome
+FLOW Onboarding > Creating an account
+  su-role
+  su-lecturer
+  su-staff
+  su-applicant
+  su-graduate
+  su-id
+  su-id-format
+  su-id-exists
+  su-details
+  su-photo-sheet
+  su-dept-list
+  su-level-list
+  su-handle-taken
+  su-email
+  su-email-code
+  su-code-wrong
+  su-code-expired
+  su-password
+  su-terms
+  su-proof
+  su-proof-camera
+  su-proof-review
+  su-vouch-pick
+  su-under18
+  su-invite
+  su-invite-bad
+  su-pending
+  su-rejected
+  su-moreinfo
+  su-edit-waiting
+  su-approved
+  su-under16
+  su-vouch-wait
+  su-vouch-declined
+  su-staff-email
+  su-staff-email-expired
+  su-failed
+FLOW Onboarding > Recovery email
+  recovery-later
+FLOW Onboarding > Terms acceptance
+  terms-new
+FLOW Onboarding > Completing account setup
+  setup-courses
+  setup-interests
+  setup-follow
+  setup-notifs
+  setup-done
+FLOW Onboarding > Permissions
+  perm-push
+  perm-camera
+  perm-photos
+  perm-location
+  perm-push-off
+  perm-denied-set
+FLOW Onboarding > Add to home screen
+  add-to-home
+
+GROUP Sign in
+FLOW Sign in > Just looking around
+  guest-home
+  guest-gate
+FLOW Sign in > Opened signed out
+  login-lookup
+FLOW Sign in > Signing in
+  signin
+  signin-typing
+  signin-error
+FLOW Sign in > Human check
+  human-check
+FLOW Sign in > Signed out by the system
+  signout-system
+  acct-expired
+FLOW Sign in > Face ID prompt
+  faceid
+FLOW Sign in > App Lock
+  applock-offer
+  applock-why
+  applock-locked
+FLOW Sign in > Resetting password
+  forgot
+  forgot-sent
+  pw-new
+  pw-expired
+  pw-done
+
+GROUP Settings
+FLOW Settings > Legal
+  legal-contents
+  legal-privacy
+  legal-guidelines
+FLOW Settings > Logging out
+  signout-alert
+FLOW Settings > Deleting account
+  delete-account
+  delete-account-rest
+  delete-scheduled
+FLOW Settings > Language
+  settings-sheet-lang
+FLOW Settings > Account
+  settings-password
+  settings-account
+  settings-devices
+  twostep-setup
+FLOW Settings > Verification request
+  verify-request
+  settings-verify
+FLOW Settings > Settings
+  settings-home
+FLOW Settings > Data saver
+  data-saver-choices
+  settings-data
+FLOW Settings > Download my data
+  download-data-states
+  settings-download-data
+FLOW Settings > Privacy & safety
+  settings-privacy
+  settings-anon-feed
+  settings-blocked
+  settings-muted
+FLOW Settings > App Lock
+  settings-applock
+FLOW Settings > Notification settings
+  settings-notifs
+  settings-notifs-chats
+  settings-quiet
+  chat-notifs-one
+FLOW Settings > Appearance
+  settings-appearance
+  settings-visual
+FLOW Settings > Safety center
+  settings-safety
+  moderation-how
+  my-reports
+  my-strikes
+  appeal-write
+  account-correct
+  settings-mistakes
+FLOW Settings > Help
+  get-help
+  settings-help
+  help-rest
+  settings-about
+  terms-page
+
+GROUP Home
+FLOW Home > Home feed
+  home-foryou
+  home-foryou-anon
+  home-following
+  home-campus
+  home-loading
+  home-refresh
+  home-newposts
+  home-offline
+  home-empty-following
+  home-pending
+  feed-exam-mode
+  feed-ends
+  feed-order
+FLOW Home > Hashtag page
+  home-hashtag
+FLOW Home > Department community
+  home-dept
+  dept-members
+  dept-menu
+FLOW Home > Today card
+  today-states
+FLOW Home > Reacting to a post
+  home-reactions
+  home-like-burst
+  reactions-list
+FLOW Home > Post menu
+  post-menu
+  post-own-menu
+  post-hidden
+FLOW Home > Sharing a post
+  share-sheet
+FLOW Home > Reporting a post
+  report-reasons
+  report-selfharm
+  report-done
+  report-details
+FLOW Home > Blocking a user
+  block-confirm
+FLOW Home > Resharing a post
+  reshare-sheet
+  reshare-quote
+  post-reshared
+FLOW Home > Sponsored deal
+  home-sponsored
+FLOW Home > Post formats
+  post-multi
+  post-video
+  post-voice-text
+  post-cards
+  home-poll
+  poll-before
+  poll-final
+FLOW Home > Post detail
+  post-detail
+  photo-fullscreen
+  link-preview
+  leaving-app
+FLOW Home > Commenting on a post
+  comments-sheet
+  comment-typing
+  comment-thread
+  comment-menu-other
+  comment-menu-own
+  post-delete-comment
+  comments-empty
+FLOW Home > Editing a post
+  post-edit
+  post-delete-confirm
+  post-recently-deleted
+  post-archived
+  post-states
+  post-held
+  post-removed
+FLOW Home > Composer suggestions
+  compose-suggest
+
+GROUP Anonymous
+FLOW Anonymous > Anonymous feed
+  pulse-feed
+  pulse-detail
+  pulse-hidden
+  anon-states
+  anon-off
+  pulse-trending
+FLOW Anonymous > Anonymous compose
+  pulse-compose
+  gist-attach
+  gist-sent
+  gist-media-feed
+  gist-blocked
+  gist-under18
+FLOW Anonymous > My anonymous posts
+  gists-mine
+FLOW Anonymous > Post menu
+  gist-menu-other
+  gist-menu-own
+FLOW Anonymous > Deleting a post
+  gist-delete-confirm
+FLOW Anonymous > Reacting to a post
+  gist-react
+FLOW Anonymous > Comments
+  anon-comments-off
+  anon-comment-menu
+FLOW Anonymous > Anonymous roles
+  anon-staff-view
+FLOW Anonymous > Anonymous near you
+  anon-near-you
+FLOW Anonymous > Anonymous search
+  anon-search
+FLOW Anonymous > How anonymity works
+  pulse-explainer
+FLOW Anonymous > Anonymous voice
+  pulse-voice
+
+GROUP Publishing
+FLOW Publishing > Camera
+  create-camera
+  cam-tools
+  create-video
+FLOW Publishing > Editing a photo
+  edit-text
+  edit-stickers
+  edit-draw
+  edit-music
+  edit-crop
+FLOW Publishing > Sticker packs
+  sticker-packs
+  sticker-pack-detail
+FLOW Publishing > Gallery
+  create-gallery
+  create-multi
+  gallery-albums
+FLOW Publishing > Video
+  video-trim
+  clip-tools
+  clip-review
+  clip-recording
+  create-captured
+FLOW Publishing > Publishing a post
+  create-text
+  create-poll
+  create-voice
+  quick-poll
+  meme-templates
+  meme-edit
+  create-share
+  place-search
+  tag-people
+  topic-pick
+  create-audience
+  create-uploading
+  create-posted
+  create-discard
+  drafts
+  upload-failed
+  voice-review
+  close-friends
+  class-group-pick
+  details-anon-on
+  create-menu
+  content-types
+
+GROUP Stories & status
+FLOW Stories & status > Watching stories
+  moments-viewer
+  moment-video
+  moment-states
+FLOW Stories & status > Replying to a story
+  moment-reply
+  moment-reply-sent
+FLOW Stories & status > My Moments
+  moments-mine
+  moment-mine-play
+  moment-noviewers
+  moments-history
+  moment-menu
+FLOW Stories & status > Official notice story
+  notice-story
+  notice-react
+FLOW Stories & status > Moment audience
+  moment-audience
+
+GROUP Reels
+FLOW Reels > Clips
+  clips-viewer
+  clip-menu
+  clips-tabs-states
+  clips-intro
+  clips-how
+  clips-comments
+  clip-comment-box
+  sound-page
+FLOW Reels > Creating a clip
+  clips-create
+  clips-publish
+FLOW Reels > Sending a gift
+  tip-sheet
+  tip-sent
+  tip-failed
+
+GROUP Explore & Search
+FLOW Explore & Search > Exploring
+  explore-home
+  explore-states
+  explore-people
+FLOW Explore & Search > Searching GSU Connect
+  search-focus
+  search-recent
+  search-results
+  search-people-tab
+  explore-filters
+  search-empty
+FLOW Explore & Search > Course page
+  course-page
+FLOW Explore & Search > Class reps and lecturers
+  reps-lecturers
+FLOW Explore & Search > Study partners
+  study-partners
+FLOW Explore & Search > Clubs and societies
+  clubs
+FLOW Explore & Search > Scan QR
+  qr-scan
+  qr-results
+FLOW Explore & Search > My invites
+  invites-mine
+FLOW Explore & Search > Invite friends
+  explore-invite
+
+GROUP Campus fun
+FLOW Campus fun > Campus Clash
+  clash-hub
+  clash-voted
+  clash-hot-take
+  clash-leaderboard
+  clash-photo
+FLOW Campus fun > Photo contest
+  contest-entry
+FLOW Campus fun > Daily Drop
+  drop-states
+  drop-types
+  drop-intro
+  drop-play
+  drop-result
+  friends-drop
+FLOW Campus fun > Spotlight
+  spotlight-nominate
+  spotlight
+FLOW Campus fun > Streaks
+  streak-lost
+  streak-milestones
+  streak-detail
+  streak-milestone
+  points-page
+  badge-page
+FLOW Campus fun > GSU Wrapped
+  wrapped-1
+  wrapped-2
+  wrapped-3
+  wrapped-4
+  wrapped-5
+  wrapped-not-ready
+FLOW Campus fun > Share pictures
+  share-pictures
+
+GROUP Live audio & video
+FLOW Live audio & video > Live rooms
+  live-room
+  live-list
+  live-start
+  live-host
+  live-speak-allowed
+  live-ended
+  live-minibar
+  live-menu
+
+GROUP Chats
+FLOW Chats > Chat list
+  chats-list
+  chats-unread
+  chats-archived
+  chats-empty
+  chat-swipe-actions
+  chats-swipe
+FLOW Chats > Searching messages
+  chats-search
+  chat-search-in
+FLOW Chats > Message requests
+  request-open
+  chat-requests
+FLOW Chats > Chat info
+  chat-info
+  chat-media
+  starred
+FLOW Chats > Creating a group chat
+  chat-new
+  group-new
+  group-pick
+FLOW Chats > Chatting with a user
+  chat-thread
+  chat-typing
+  chat-call
+FLOW Chats > Message menu
+  chat-menu
+  msg-menu-mine
+  msg-menu-other
+FLOW Chats > Deleting a message
+  delete-msg
+  msg-deleted
+FLOW Chats > Message info
+  msg-info
+FLOW Chats > Forwarding a message
+  forward-pick
+FLOW Chats > Reactions
+  reactions-all
+FLOW Chats > Emoji and stickers
+  emoji-keyboard
+FLOW Chats > Sending photos
+  send-photo
+  photo-viewer
+FLOW Chats > Sending a document
+  send-file-loc
+FLOW Chats > Creating a poll
+  chat-poll-make
+FLOW Chats > Sending a contact
+  chat-contact-event
+FLOW Chats > Sending an audio
+  voice-locked
+  chat-voice
+FLOW Chats > Message states
+  bubble-types
+  msg-not-sent
+  chat-new-msgs
+FLOW Chats > Group chat
+  group-mention
+  group-setup
+  group-info-edit
+  group-member-menu
+  mute-times
+  leave-group
+  chat-group
+  group-info
+FLOW Chats > Class chat
+  class-group-new
+  join-class-room
+  class-chat-extras
+  chat-course
+FLOW Chats > Official channel
+  official-channel
+FLOW Chats > Chat privacy
+  chat-privacy
+  chat-blocked
+  cant-message
+FLOW Chats > Reporting a chat
+  chat-report
+FLOW Chats > Chat empty
+  chat-empty-fail
+FLOW Chats > Replying to a message
+  chat-reply
+FLOW Chats > Attach menu
+  chat-attach
+FLOW Chats > Deleting a chat
+  chat-delete
+FLOW Chats > Anonymous chat
+  anon-chat-start
+  anon-chat-thread
+
+GROUP Calls
+FLOW Calls > Calls
+  call-incoming
+  call-list
+  video-call
+
+GROUP Campus Hub
+FLOW Campus Hub > Campus Today
+  campus-today
+  campus-offline
+FLOW Campus Hub > Class radar
+  class-radar
+  class-radar-post
+FLOW Campus Hub > Timetable
+  timetable-day
+  class-add
+  timetable-free
+  timetable-week
+  timetable-exams
+FLOW Campus Hub > Calendar
+  calendar-month
+  deadline-detail
+FLOW Campus Hub > Exams
+  exam-clash
+FLOW Campus Hub > Classes
+  class-detail
+  class-page-menu
+FLOW Campus Hub > Notices
+  notices-list
+  notices-search
+  notice-actions
+  notice-attachment
+  emergency-student
+  my-submissions
+  notice-detail
+FLOW Campus Hub > Past questions
+  pq-list
+  pq-course
+  pq-answers
+  pq-detail
+FLOW Campus Hub > GPA calculator
+  gpa-calc
+  gpa-add-course
+  gpa-history
+  gpa-result
+FLOW Campus Hub > Study Library
+  library-home
+  book-detail
+  library-upload
+  library-upload-done
+  library-mine
+  offline-files
+  library-states
+FLOW Campus Hub > Focus timer
+  focus-timer
+  focus-states
+FLOW Campus Hub > Campus Deals
+  deals-list
+  deal-states
+FLOW Campus Hub > Campus map
+  campus-map
+  map-places
+FLOW Campus Hub > Offices and partners
+  office-student
+  office-student-page
+
+GROUP Class check-in
+FLOW Class check-in > Check-in
+  checkin-student
+  checkin-states
+  checkin-why
+  checkin-success
+  checkin-wrong
+  checkin-gps
+FLOW Class check-in > My attendance
+  attendance-mine
+FLOW Class check-in > Lecturer check-in
+  lect-class-pick
+  roster-flagged
+  attendance-export
+  checkin-lecturer-start
+  checkin-lecturer-code
+  checkin-end-confirm
+  checkin-roster
+  checkin-projector
+FLOW Class check-in > Attendance summary
+  checkin-summary
+
+GROUP Marketplace
+FLOW Marketplace > Marketplace
+  market-home
+  market-search
+  market-category
+  market-nothing
+  market-loading
+  market-listing
+  seller-page
+  market-report-item
+  market-saved
+  market-sell
+  market-waiting
+  market-live
+  market-refused
+FLOW Marketplace > My items
+  market-mine
+  market-edit
+  market-sold-sheet
+  market-remove-confirm
+  market-boost
+  market-cant-18
+  market-cant-unverified
+
+GROUP Rides
+FLOW Rides > Ride share
+  rides-home
+  rides-where
+  rides-nobody
+  rides-offer
+  rides-published
+  rides-inbox
+  rides-request
+  rides-requested
+  rides-tracking
+  rides-split
+  rides-safety
+  rides-leave
+  rides-rate
+  rides-empty
+  rides-accepted
+  rides-arrived
+  rides-pay
+  rides-chat
+
+GROUP Events
+FLOW Events > Events
+  events-home
+  event-detail
+  event-going
+  event-ticket
+  ticket-pay
+  ticket-pay-failed
+  ticket-refund
+  tickets-mine
+  ticket-used
+  event-cancelled
+FLOW Events > Event owner
+  event-owner
+  event-guests
+  event-scan
+  event-edit
+  event-cancel-confirm
+FLOW Events > Creating an event
+  event-create
+  event-create-2
+
+GROUP Profile
+FLOW Profile > My profile
+  profile-me
+  profile-clips
+  profile-moments-tab
+  profile-about
+  profile-badges
+  profile-themes
+  theme-preview
+  profile-frames
+  profile-lecturer
+FLOW Profile > Editing profile
+  edit-profile-more
+  profile-edit
+  profile-photo-sheet
+FLOW Profile > Someone's profile
+  profile-other
+  profile-private
+  person-menu
+  profile-missing
+  connect-states
+  profile-roles
+FLOW Profile > Connections
+  connections-rest
+  profile-followers
+  profile-requests
+FLOW Profile > Saved
+  saved-collections
+  profile-saved
+FLOW Profile > Share a profile
+  profile-qr
+  profile-qr-back
+  connect-card-reset
+  connect-reset-confirm
+  card-scanned
+  card-styles
+  card-wallet
+FLOW Profile > Subscriptions & plans
+  plus-sheet
+  plus-pay
+  plus-paid
+  plus-failed
+  plus-manage
+  plus-cancel
+
+GROUP Notifications
+FLOW Notifications > Notifications
+  notifs
+  notif-types
+  notif-rows-more
+  notif-filters
+  vouch-request
+  notifs-empty
+
+GROUP Widgets & system
+FLOW Widgets & system > Lock screen
+  lockscreen
+  lockscreen-actions
+  lock-snoozed
+FLOW Widgets & system > Widgets
+  widget
+  widget-more
+  widget-gallery
+FLOW Widgets & system > Android
+  android-fingerprint
+  android-permission
+  android-notifs
+  android-update
+  android-more
+
+GROUP System states
+FLOW System states > Offline
+  state-offline
+  state-slow
+  state-error
+FLOW System states > Maintenance
+  state-maintenance
+  state-update
+  update-progress
+  feature-off
+FLOW System states > Account suspended
+  state-blocked
+  state-ratelimit
+FLOW System states > Permissions denied
+  state-camera-denied
+FLOW System states > Not found
+  state-404
+FLOW System states > Messages
+  state-toasts
+  state-empty-saved
+FLOW System states > Loading skeletons
+  state-skeleton-chat
+  lib-loading
+  lib-errors
+FLOW System states > Library
+  lib-forms
+  lib-confirms
+  lib-toasts
+  lib-layouts
+FLOW System states > Emails
+  outside-emails
+FLOW System states > Website
+  outside-website
+  outside-safety-icons
+
+GROUP Admin & management
+FLOW Admin & management > Admin dashboard
+  admin-dashboard
+FLOW Admin & management > Admin users
+  admin-users
+  admin-user-detail
+  admin-user-actions
+  admin-grant-access
+  admin-scoped
+FLOW Admin & management > Departments & courses
+  admin-dept-open
+  admin-departments
+FLOW Admin & management > Roles & access
+  admin-roles
+FLOW Admin & management > Approvals
+  admin-approvals
+  admin-signups
+  admin-signup-filter
+  admin-signup-remind
+  admin-approval-detail
+  admin-reject-reasons
+  admin-proof-open
+  admin-groups
+  admin-group-open
+FLOW Admin & management > Moderation
+  admin-report-open
+  admin-anon-second
+  admin-anon-reveal
+  admin-moderation
+  admin-comments
+  admin-comment-open
+  admin-keywords
+FLOW Admin & management > Appeals
+  admin-appeal-open
+  admin-appeals
+FLOW Admin & management > Study Library review
+  admin-library
+  admin-file-review
+FLOW Admin & management > Feature flags
+  admin-flags
+  admin-flag-confirm
+FLOW Admin & management > Partners & ads
+  admin-partners
+  admin-ad-review
+  admin-partner-tabs
+FLOW Admin & management > Content studio
+  admin-content
+  studio-compose
+FLOW Admin & management > Admin on a computer
+  admin-web
+FLOW Admin & management > Support inbox
+  support-open
+  admin-support
+FLOW Admin & management > Invite codes
+  admin-invites
+FLOW Admin & management > App health
+  admin-health
+FLOW Admin & management > Security
+  admin-security
+  admin-twostep-signin
+FLOW Admin & management > Audit log
+  admin-audit
+  admin-audit-detail
+FLOW Admin & management > Data requests
+  admin-data-requests
+FLOW Admin & management > Push campaigns
+  admin-campaigns
+FLOW Admin & management > School settings
+  admin-schools
+FLOW Admin & management > Management
+  mgmt-insights
+  mgmt-attendance
+  mgmt-channel
+  mgmt-channel-sent
+  mgmt-broadcast
+FLOW Admin & management > Moderator
+  mod-home
+FLOW Admin & management > Lecturer questions
+  lect-questions
+FLOW Admin & management > Office
+  office-home
+
+GROUP Sponsors & partners
+FLOW Sponsors & partners > Partner
+  sponsor-why
+  sponsor-onboard
+  sponsor-submitted
+  sponsor-home
+  sponsor-create
+  sponsor-preview
+  sponsor-pay
+  sponsor-paid
+  sponsor-results
+  sponsor-redeem
+  business-billing
+FLOW Sponsors & partners > Deal detail
+  deal-detail
+
+GROUP Lecturer & office tools
+FLOW Lecturer & office tools > Lecturer tools
+  lect-home
+  role-tools
+  office-hours
+  lect-answer
+  poll-new
+  lect-mark-correct
+  lect-file-verify
+  my-classes
+  announce-sent
+  notice-audience
+  lect-ask
+  office-readcounts
+  class-poll
+FLOW Lecturer & office tools > Class rep
+  classrep-home
+  class-moderate
+  classrep-approvals
+  classrep-post
+FLOW Lecturer & office tools > Ambassador
+  ambassador-codes
+FLOW Lecturer & office tools > Office
+  office-request-open
+  lostfound-admin
+  office-post
+  notice-create
+FLOW Lecturer & office tools > Management
+  mgmt-survey
+  mgmt-concern
+FLOW Lecturer & office tools > Emergency broadcast
+  emergency-compose
+FLOW Lecturer & office tools > Moderator
+  mod-report-open

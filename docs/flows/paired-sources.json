@@ -1,0 +1,1507 @@
+{
+"add-to-home": {
+"dark": "comparison/design-vs-app/setup/app/66-add-to-home-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/66-add-to-home-375.png",
+"no": 66,
+"verdict": "New"
+},
+"admin-audit": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/I-019.jpg",
+"no": 611,
+"verdict": "Extend"
+},
+"admin-departments": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-016.jpg",
+"no": 600,
+"verdict": "Rebuild"
+},
+"admin-flag-confirm": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/I-018.jpg",
+"no": 589,
+"verdict": "Rebuild"
+},
+"admin-flags": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-018.jpg",
+"no": 588,
+"verdict": "Rebuild"
+},
+"admin-group-open": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/I-015.jpg",
+"no": 602,
+"verdict": "Extend"
+},
+"admin-groups": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/I-015.jpg",
+"no": 601,
+"verdict": "Extend"
+},
+"admin-roles": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-013.jpg",
+"no": 576,
+"verdict": "Rebuild"
+},
+"admin-users": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-011.jpg",
+"no": 570,
+"verdict": "Rebuild"
+},
+"applock-locked": {
+"dark": "comparison/design-vs-app/signup/app/17-applock-locked-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/17-applock-locked-375.png",
+"no": 17,
+"verdict": "New"
+},
+"applock-offer": {
+"dark": "comparison/design-vs-app/signup/app/15-applock-offer-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/15-applock-offer-375.png",
+"no": 15,
+"verdict": "New"
+},
+"applock-why": {
+"dark": "comparison/design-vs-app/signup/app/16-applock-why-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/16-applock-why-375.png",
+"no": 16,
+"verdict": "New"
+},
+"attendance-export": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/386.png",
+"no": 386,
+"verdict": "Extend"
+},
+"attendance-mine": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/383.png",
+"no": 383,
+"verdict": "New"
+},
+"auth-welcome": {
+"dark": "comparison/design-vs-app/launch/app/5-get-started-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/launch/app/5-get-started-375.png",
+"no": 5,
+"verdict": "Rebuild"
+},
+"block-confirm": {
+"dark": "comparison/design-vs-app/home/app/83-block-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/83-block-375.png",
+"no": 83,
+"verdict": "New"
+},
+"campus-today": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-001.jpg",
+"no": 333,
+"verdict": "Rebuild"
+},
+"card-scanned": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-007.jpg",
+"no": 480,
+"verdict": "Rebuild"
+},
+"card-styles": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-007.jpg",
+"no": 481,
+"verdict": "Rebuild"
+},
+"chat-attach": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/D-068.jpg",
+"no": 324,
+"verdict": "Extend"
+},
+"chat-blocked": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/E-018.jpg",
+"no": 317,
+"verdict": "Rebuild"
+},
+"chat-info": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/E-008.jpg",
+"no": 278,
+"verdict": "Rebuild"
+},
+"chat-media": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/E-003.jpg",
+"no": 280,
+"verdict": "Rebuild"
+},
+"chat-new": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/D-022.jpg",
+"no": 284,
+"verdict": "Extend"
+},
+"chat-reply": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/D-063.jpg",
+"no": 322,
+"verdict": "Rebuild"
+},
+"chat-report": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-051.jpg",
+"no": 319,
+"verdict": "Rebuild"
+},
+"chat-requests": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-056.jpg",
+"no": 283,
+"verdict": "Rebuild"
+},
+"chat-search-in": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/E-022.jpg",
+"no": 279,
+"verdict": "Extend"
+},
+"chat-swipe-actions": {
+"dark": null,
+"how": "matched by app screen name, score 0.9",
+"light": "comparison/phone-7way/shots/D-008.jpg",
+"no": 275,
+"verdict": "Extend"
+},
+"chat-typing": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-035.jpg",
+"no": 287,
+"verdict": "Rebuild"
+},
+"chats-archived": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/D-015.jpg",
+"no": 274,
+"verdict": "Extend"
+},
+"chats-unread": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/D-003.jpg",
+"no": 273,
+"verdict": "Rebuild"
+},
+"checkin-end-confirm": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/392.png",
+"no": 392,
+"verdict": "Extend"
+},
+"checkin-gps": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/389.png",
+"no": 389,
+"verdict": "New"
+},
+"checkin-lecturer-code": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/391.png",
+"no": 391,
+"verdict": "Rebuild"
+},
+"checkin-lecturer-start": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/390.png",
+"no": 390,
+"verdict": "Rebuild"
+},
+"checkin-projector": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/394.png",
+"no": 394,
+"verdict": "New"
+},
+"checkin-roster": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/393.png",
+"no": 393,
+"verdict": "Rebuild"
+},
+"checkin-states": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/381-no-class.png",
+"no": 381,
+"verdict": "Rebuild"
+},
+"checkin-success": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/387.png",
+"no": 387,
+"verdict": "Rebuild"
+},
+"checkin-summary": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/395.png",
+"no": 395,
+"verdict": "Keep"
+},
+"checkin-why": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/382.png",
+"no": 382,
+"verdict": "New"
+},
+"checkin-wrong": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/388.png",
+"no": 388,
+"verdict": "Extend"
+},
+"class-group-new": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/D-026.jpg",
+"no": 309,
+"verdict": "Rebuild"
+},
+"class-group-pick": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-042.jpg",
+"no": 174,
+"verdict": "Rebuild"
+},
+"classrep-approvals": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-040.jpg",
+"no": 646,
+"verdict": "Rebuild"
+},
+"clips-publish": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-024.jpg",
+"no": 218,
+"verdict": "Rebuild"
+},
+"create-audience": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-041.jpg",
+"no": 185,
+"verdict": "Rebuild"
+},
+"create-camera": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-035.jpg",
+"no": 153,
+"verdict": "Rebuild"
+},
+"create-menu": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-035.jpg",
+"no": 194,
+"verdict": "Rebuild"
+},
+"create-poll": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-035.jpg",
+"no": 187,
+"verdict": "Rebuild"
+},
+"create-posted": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-046.jpg",
+"no": 191,
+"verdict": "Rebuild"
+},
+"create-share": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-024.jpg",
+"no": 170,
+"verdict": "Rebuild"
+},
+"create-voice": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-035.jpg",
+"no": 188,
+"verdict": "Rebuild"
+},
+"deal-detail": {
+"dark": "comparison/design-vs-app/home/app/89-deal-page-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/89-deal-page-375.png",
+"no": 626,
+"verdict": "Flag"
+},
+"delete-account": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-053.jpg",
+"no": 539,
+"verdict": "Extend"
+},
+"delete-msg": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-054.jpg",
+"no": 291,
+"verdict": "Rebuild"
+},
+"delete-scheduled": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/H-053.jpg",
+"no": 541,
+"verdict": "Rebuild"
+},
+"download-data-states": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/H-052.jpg",
+"no": 503,
+"verdict": "Rebuild"
+},
+"explore-filters": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-010.jpg",
+"no": 225,
+"verdict": "Rebuild"
+},
+"explore-home": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-001.jpg",
+"no": 220,
+"verdict": "Rebuild"
+},
+"explore-people": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-002.jpg",
+"no": 234,
+"verdict": "Rebuild"
+},
+"faceid": {
+"dark": "comparison/design-vs-app/auth/app/14-faceid-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/14-faceid-375.png",
+"no": 14,
+"verdict": "New"
+},
+"feed-ends": {
+"dark": "comparison/design-vs-app/home/app/109-ends-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/109-ends-375.png",
+"no": 109,
+"verdict": "Keep"
+},
+"feed-order": {
+"dark": "comparison/design-vs-app/home/app/110-order-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/110-order-375.png",
+"no": 110,
+"verdict": "New"
+},
+"forgot": {
+"dark": "comparison/design-vs-app/signup/app/18-forgot-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/18-forgot-375.png",
+"no": 18,
+"verdict": "New"
+},
+"forgot-sent": {
+"dark": "comparison/design-vs-app/signup/app/19-forgot-sent-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/19-forgot-sent-375.png",
+"no": 19,
+"verdict": "New"
+},
+"gist-menu-other": {
+"dark": null,
+"how": "matched by app screen name, score 0.55",
+"light": "comparison/phone-7way/shots/C-025.jpg",
+"no": 133,
+"verdict": "Rebuild"
+},
+"gist-menu-own": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-025.jpg",
+"no": 134,
+"verdict": "Rebuild"
+},
+"gists-mine": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-024.jpg",
+"no": 132,
+"verdict": "Rebuild"
+},
+"gpa-calc": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/F-057.jpg",
+"no": 360,
+"verdict": "Extend"
+},
+"group-info": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/E-030.jpg",
+"no": 326,
+"verdict": "Extend"
+},
+"group-new": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/D-026.jpg",
+"no": 285,
+"verdict": "Extend"
+},
+"group-pick": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-026.jpg",
+"no": 307,
+"verdict": "Rebuild"
+},
+"guest-gate": {
+"dark": "comparison/design-vs-app/auth/app/7-guest-gate-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/7-guest-gate-375.png",
+"no": 7,
+"verdict": "Rebuild"
+},
+"guest-home": {
+"dark": "comparison/design-vs-app/auth/app/6-guest-home-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/6-guest-home-375.png",
+"no": 6,
+"verdict": "Rebuild"
+},
+"home-campus": {
+"dark": "comparison/design-vs-app/home/app/72-campus-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/72-campus-375.png",
+"no": 72,
+"verdict": "Extend"
+},
+"home-empty-following": {
+"dark": "comparison/design-vs-app/home/app/96-connections-empty-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/96-connections-empty-375.png",
+"no": 96,
+"verdict": "New"
+},
+"home-following": {
+"dark": "comparison/design-vs-app/home/app/71-connections-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/71-connections-375.png",
+"no": 71,
+"verdict": "New"
+},
+"home-foryou": {
+"dark": "comparison/design-vs-app/home/app/69-foryou-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/69-foryou-375.png",
+"no": 69,
+"verdict": "Rebuild"
+},
+"home-foryou-anon": {
+"dark": "comparison/design-vs-app/home/app/70-anon-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/70-anon-375.png",
+"no": 70,
+"verdict": "Keep"
+},
+"home-like-burst": {
+"dark": "comparison/design-vs-app/home/app/77-burst-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/77-burst-375.png",
+"no": 77,
+"verdict": "Extend"
+},
+"home-loading": {
+"dark": "comparison/design-vs-app/home/app/73-loading-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/73-loading-375.png",
+"no": 73,
+"verdict": "Keep"
+},
+"home-offline": {
+"dark": "comparison/design-vs-app/home/app/84-offline-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/84-offline-375.png",
+"no": 84,
+"verdict": "New"
+},
+"home-poll": {
+"dark": "comparison/design-vs-app/home/app/85-poll-live-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/85-poll-live-375.png",
+"no": 85,
+"verdict": "Extend"
+},
+"home-reactions": {
+"dark": "comparison/design-vs-app/home/app/76-reactions-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/76-reactions-375.png",
+"no": 76,
+"verdict": "Extend"
+},
+"home-refresh": {
+"dark": "comparison/design-vs-app/home/app/74-refresh-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/74-refresh-375.png",
+"no": 74,
+"verdict": "Rebuild"
+},
+"human-check": {
+"dark": "comparison/design-vs-app/auth/app/12-human-check-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/12-human-check-375.png",
+"no": 12,
+"verdict": "New"
+},
+"leave-group": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/E-035.jpg",
+"no": 313,
+"verdict": "Extend"
+},
+"lect-class-pick": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/384.png",
+"no": 384,
+"verdict": "Rebuild"
+},
+"lect-home": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-035.jpg",
+"no": 642,
+"verdict": "Rebuild"
+},
+"legal-privacy": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/A-004.jpg",
+"no": 530,
+"verdict": "Rebuild"
+},
+"library-home": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-045.jpg",
+"no": 364,
+"verdict": "Rebuild"
+},
+"library-mine": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-051.jpg",
+"no": 368,
+"verdict": "Rebuild"
+},
+"library-upload-done": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-056.jpg",
+"no": 367,
+"verdict": "Rebuild"
+},
+"login-lookup": {
+"dark": "comparison/design-vs-app/auth/app/8-login-lookup-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/8-login-lookup-375.png",
+"no": 8,
+"verdict": "New"
+},
+"moment-reply-sent": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/C-061.jpg",
+"no": 201,
+"verdict": "Extend"
+},
+"moments-mine": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/C-056.jpg",
+"no": 198,
+"verdict": "Extend"
+},
+"moments-viewer": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/C-056.jpg",
+"no": 195,
+"verdict": "Extend"
+},
+"msg-info": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-050.jpg",
+"no": 293,
+"verdict": "Rebuild"
+},
+"msg-menu-mine": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/D-039.jpg",
+"no": 289,
+"verdict": "Rebuild"
+},
+"msg-not-sent": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-036.jpg",
+"no": 304,
+"verdict": "Rebuild"
+},
+"notice-create": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/I-031.jpg",
+"no": 665,
+"verdict": "Rebuild"
+},
+"notice-detail": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/F-038.jpg",
+"no": 355,
+"verdict": "Extend"
+},
+"notices-list": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-028.jpg",
+"no": 349,
+"verdict": "Rebuild"
+},
+"notifs": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/G-030.jpg",
+"no": 486,
+"verdict": "Extend"
+},
+"notifs-empty": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/G-030.jpg",
+"no": 491,
+"verdict": "Rebuild"
+},
+"onb-1": {
+"dark": "comparison/design-vs-app/launch/app/2-welcome-people-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/launch/app/2-welcome-people-375.png",
+"no": 2,
+"verdict": "Rebuild"
+},
+"onb-2": {
+"dark": "comparison/design-vs-app/launch/app/3-welcome-anonymous-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/launch/app/3-welcome-anonymous-375.png",
+"no": 3,
+"verdict": "Rebuild"
+},
+"onb-3": {
+"dark": "comparison/design-vs-app/launch/app/4-welcome-campus-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/launch/app/4-welcome-campus-375.png",
+"no": 4,
+"verdict": "Rebuild"
+},
+"perm-camera": {
+"dark": "comparison/design-vs-app/setup/app/63-perm-camera-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/63-perm-camera-375.png",
+"no": 63,
+"verdict": "New"
+},
+"perm-denied-set": {
+"dark": "comparison/design-vs-app/setup/app/68-perm-denied-set-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/68-perm-denied-set-375.png",
+"no": 68,
+"verdict": "New"
+},
+"perm-location": {
+"dark": "comparison/design-vs-app/setup/app/65-perm-location-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/65-perm-location-375.png",
+"no": 65,
+"verdict": "New"
+},
+"perm-photos": {
+"dark": "comparison/design-vs-app/setup/app/64-perm-photos-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/64-perm-photos-375.png",
+"no": 64,
+"verdict": "New"
+},
+"perm-push": {
+"dark": "comparison/design-vs-app/setup/app/62-perm-push-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/62-perm-push-375.png",
+"no": 62,
+"verdict": "Rebuild"
+},
+"perm-push-off": {
+"dark": "comparison/design-vs-app/setup/app/67-perm-push-off-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/67-perm-push-off-375.png",
+"no": 67,
+"verdict": "Extend"
+},
+"photo-viewer": {
+"dark": null,
+"how": "matched by app screen name, score 0.75",
+"light": "comparison/phone-7way/shots/E-005.jpg",
+"no": 298,
+"verdict": "Rebuild"
+},
+"poll-before": {
+"dark": "comparison/design-vs-app/home/app/90-poll-before-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/90-poll-before-375.png",
+"no": 90,
+"verdict": "Extend"
+},
+"poll-final": {
+"dark": "comparison/design-vs-app/home/app/91-poll-final-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/91-poll-final-375.png",
+"no": 91,
+"verdict": "Extend"
+},
+"post-cards": {
+"dark": "comparison/design-vs-app/home/app/89-deal-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/89-deal-375.png",
+"no": 89,
+"verdict": "New"
+},
+"post-delete-confirm": {
+"dark": "comparison/design-vs-app/home/app/98-delete-confirm-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/98-delete-confirm-375.png",
+"no": 98,
+"verdict": "Extend"
+},
+"post-detail": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-024.jpg",
+"no": 113,
+"verdict": "Rebuild"
+},
+"post-edit": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-024.jpg",
+"no": 128,
+"verdict": "Rebuild"
+},
+"post-hidden": {
+"dark": "comparison/design-vs-app/home/app/102-hidden-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/102-hidden-375.png",
+"no": 102,
+"verdict": "Extend"
+},
+"post-menu": {
+"dark": "comparison/design-vs-app/home/app/78-menu-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/78-menu-375.png",
+"no": 78,
+"verdict": "Extend"
+},
+"post-multi": {
+"dark": "comparison/design-vs-app/home/app/86-multi-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/86-multi-375.png",
+"no": 86,
+"verdict": "Extend"
+},
+"post-own-menu": {
+"dark": "comparison/design-vs-app/home/app/97-own-menu-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/97-own-menu-375.png",
+"no": 97,
+"verdict": "Extend"
+},
+"post-recently-deleted": {
+"dark": "comparison/design-vs-app/home/app/99-recently-deleted-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/99-recently-deleted-375.png",
+"no": 99,
+"verdict": "New"
+},
+"post-reshared": {
+"dark": "comparison/design-vs-app/home/app/94-reshared-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/94-reshared-375.png",
+"no": 94,
+"verdict": "Extend"
+},
+"post-video": {
+"dark": "comparison/design-vs-app/home/app/87-video-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/87-video-375.png",
+"no": 87,
+"verdict": "New"
+},
+"post-voice-text": {
+"dark": "comparison/design-vs-app/home/app/88-voice-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/88-voice-375.png",
+"no": 88,
+"verdict": "New"
+},
+"pq-list": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/F-046.jpg",
+"no": 356,
+"verdict": "Rebuild"
+},
+"profile-edit": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-010.jpg",
+"no": 464,
+"verdict": "Extend"
+},
+"profile-frames": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-002.jpg",
+"no": 468,
+"verdict": "Rebuild"
+},
+"profile-lecturer": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-002.jpg",
+"no": 483,
+"verdict": "Rebuild"
+},
+"profile-me": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-002.jpg",
+"no": 450,
+"verdict": "Extend"
+},
+"profile-other": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-002.jpg",
+"no": 462,
+"verdict": "Rebuild"
+},
+"profile-private": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-002.jpg",
+"no": 463,
+"verdict": "Rebuild"
+},
+"profile-qr-back": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-008.jpg",
+"no": 477,
+"verdict": "Rebuild"
+},
+"profile-saved": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-006.jpg",
+"no": 484,
+"verdict": "Rebuild"
+},
+"pw-new": {
+"dark": "comparison/design-vs-app/signup/app/20-pw-new-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/20-pw-new-375.png",
+"no": 20,
+"verdict": "New"
+},
+"reactions-all": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-042.jpg",
+"no": 295,
+"verdict": "Rebuild"
+},
+"report-done": {
+"dark": "comparison/design-vs-app/home/app/82-done-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/82-done-375.png",
+"no": 82,
+"verdict": "New"
+},
+"report-reasons": {
+"dark": "comparison/design-vs-app/home/app/80-report-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/80-report-375.png",
+"no": 80,
+"verdict": "Extend"
+},
+"report-selfharm": {
+"dark": "comparison/design-vs-app/home/app/81-selfharm-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/81-selfharm-375.png",
+"no": 81,
+"verdict": "New"
+},
+"reshare-quote": {
+"dark": "comparison/design-vs-app/home/app/93-quote-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/93-quote-375.png",
+"no": 93,
+"verdict": "Extend"
+},
+"reshare-sheet": {
+"dark": "comparison/design-vs-app/home/app/92-reshare-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/92-reshare-375.png",
+"no": 92,
+"verdict": "Extend"
+},
+"roster-flagged": {
+"dark": null,
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/checkin/app/385.png",
+"no": 385,
+"verdict": "New"
+},
+"search-empty": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/G-025.jpg",
+"no": 233,
+"verdict": "Rebuild"
+},
+"search-results": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/G-025.jpg",
+"no": 223,
+"verdict": "Extend"
+},
+"send-file-loc": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/E-003.jpg",
+"no": 299,
+"verdict": "Rebuild"
+},
+"send-photo": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-076.jpg",
+"no": 297,
+"verdict": "Rebuild"
+},
+"settings-about": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-057.jpg",
+"no": 527,
+"verdict": "Rebuild"
+},
+"settings-account": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/H-023.jpg",
+"no": 499,
+"verdict": "Rebuild"
+},
+"settings-appearance": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-038.jpg",
+"no": 510,
+"verdict": "Extend"
+},
+"settings-download-data": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-052.jpg",
+"no": 515,
+"verdict": "Extend"
+},
+"settings-home": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-021.jpg",
+"no": 498,
+"verdict": "Extend"
+},
+"settings-notifs": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-034.jpg",
+"no": 507,
+"verdict": "Extend"
+},
+"settings-password": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-026.jpg",
+"no": 543,
+"verdict": "Extend"
+},
+"settings-quiet": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-036.jpg",
+"no": 509,
+"verdict": "Extend"
+},
+"settings-sheet-lang": {
+"dark": null,
+"how": "matched by app screen name, score 1.0",
+"light": "comparison/phone-7way/shots/H-047.jpg",
+"no": 542,
+"verdict": "Extend"
+},
+"setup-courses": {
+"dark": "comparison/design-vs-app/setup/app/57-setup-courses-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/57-setup-courses-375.png",
+"no": 57,
+"verdict": "New"
+},
+"setup-done": {
+"dark": "comparison/design-vs-app/setup/app/61-setup-done-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/61-setup-done-375.png",
+"no": 61,
+"verdict": "New"
+},
+"setup-follow": {
+"dark": "comparison/design-vs-app/setup/app/59-setup-follow-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/59-setup-follow-375.png",
+"no": 59,
+"verdict": "New"
+},
+"setup-interests": {
+"dark": "comparison/design-vs-app/setup/app/58-setup-interests-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/58-setup-interests-375.png",
+"no": 58,
+"verdict": "New"
+},
+"setup-notifs": {
+"dark": "comparison/design-vs-app/setup/app/60-setup-notifs-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/setup/app/60-setup-notifs-375.png",
+"no": 60,
+"verdict": "New"
+},
+"share-sheet": {
+"dark": "comparison/design-vs-app/home/app/79-share-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/home/app/79-share-375.png",
+"no": 79,
+"verdict": "Extend"
+},
+"signin": {
+"dark": "comparison/design-vs-app/auth/app/9-signin-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/9-signin-375.png",
+"no": 9,
+"verdict": "Rebuild"
+},
+"signin-error": {
+"dark": "comparison/design-vs-app/auth/app/11-signin-error-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/11-signin-error-375.png",
+"no": 11,
+"verdict": "Rebuild"
+},
+"signin-typing": {
+"dark": "comparison/design-vs-app/auth/app/10-signin-typing-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/10-signin-typing-375.png",
+"no": 10,
+"verdict": "Extend"
+},
+"signout-system": {
+"dark": "comparison/design-vs-app/auth/app/13-signout-system-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/auth/app/13-signout-system-375.png",
+"no": 13,
+"verdict": "New"
+},
+"sound-page": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/C-057.jpg",
+"no": 209,
+"verdict": "Rebuild"
+},
+"splash": {
+"dark": "comparison/design-vs-app/launch/app/1-splash-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/launch/app/1-splash-375.png",
+"no": 1,
+"verdict": "Rebuild"
+},
+"starred": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-046.jpg",
+"no": 281,
+"verdict": "Rebuild"
+},
+"state-skeleton-chat": {
+"dark": null,
+"how": "matched by app screen name, score 0.82",
+"light": "comparison/phone-7way/shots/J-032.jpg",
+"no": 557,
+"verdict": "Rebuild"
+},
+"su-applicant": {
+"dark": "comparison/design-vs-app/signup/app/24-su-applicant-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/24-su-applicant-375.png",
+"no": 24,
+"verdict": "New"
+},
+"su-approved": {
+"dark": "comparison/design-vs-app/signup/app/51-su-approved-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/51-su-approved-375.png",
+"no": 51,
+"verdict": "New"
+},
+"su-code-expired": {
+"dark": "comparison/design-vs-app/signup/app/37-su-code-expired-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/37-su-code-expired-375.png",
+"no": 37,
+"verdict": "New"
+},
+"su-code-wrong": {
+"dark": "comparison/design-vs-app/signup/app/36-su-code-wrong-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/36-su-code-wrong-375.png",
+"no": 36,
+"verdict": "New"
+},
+"su-dept-list": {
+"dark": "comparison/design-vs-app/signup/app/31-su-dept-list-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/31-su-dept-list-375.png",
+"no": 31,
+"verdict": "New"
+},
+"su-details": {
+"dark": "comparison/design-vs-app/signup/app/29-su-details-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/29-su-details-375.png",
+"no": 29,
+"verdict": "New"
+},
+"su-edit-waiting": {
+"dark": "comparison/design-vs-app/signup/app/50-su-edit-waiting-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/50-su-edit-waiting-375.png",
+"no": 50,
+"verdict": "Rebuild"
+},
+"su-email": {
+"dark": "comparison/design-vs-app/signup/app/34-su-email-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/34-su-email-375.png",
+"no": 34,
+"verdict": "New"
+},
+"su-email-code": {
+"dark": "comparison/design-vs-app/signup/app/35-su-email-code-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/35-su-email-code-375.png",
+"no": 35,
+"verdict": "New"
+},
+"su-graduate": {
+"dark": "comparison/design-vs-app/signup/app/25-su-graduate-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/25-su-graduate-375.png",
+"no": 25,
+"verdict": "New"
+},
+"su-handle-taken": {
+"dark": "comparison/design-vs-app/signup/app/33-su-handle-taken-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/33-su-handle-taken-375.png",
+"no": 33,
+"verdict": "New"
+},
+"su-id": {
+"dark": "comparison/design-vs-app/signup/app/26-su-id-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/26-su-id-375.png",
+"no": 26,
+"verdict": "New"
+},
+"su-id-exists": {
+"dark": "comparison/design-vs-app/signup/app/28-su-id-exists-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/28-su-id-exists-375.png",
+"no": 28,
+"verdict": "New"
+},
+"su-id-format": {
+"dark": "comparison/design-vs-app/signup/app/27-su-id-format-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/27-su-id-format-375.png",
+"no": 27,
+"verdict": "New"
+},
+"su-invite": {
+"dark": "comparison/design-vs-app/signup/app/45-su-invite-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/45-su-invite-375.png",
+"no": 45,
+"verdict": "New"
+},
+"su-invite-bad": {
+"dark": "comparison/design-vs-app/signup/app/46-su-invite-bad-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/46-su-invite-bad-375.png",
+"no": 46,
+"verdict": "New"
+},
+"su-lecturer": {
+"dark": "comparison/design-vs-app/signup/app/22-su-lecturer-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/22-su-lecturer-375.png",
+"no": 22,
+"verdict": "New"
+},
+"su-level-list": {
+"dark": "comparison/design-vs-app/signup/app/32-su-level-list-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/32-su-level-list-375.png",
+"no": 32,
+"verdict": "New"
+},
+"su-moreinfo": {
+"dark": "comparison/design-vs-app/signup/app/49-su-moreinfo-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/49-su-moreinfo-375.png",
+"no": 49,
+"verdict": "New"
+},
+"su-password": {
+"dark": "comparison/design-vs-app/signup/app/38-su-password-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/38-su-password-375.png",
+"no": 38,
+"verdict": "Rebuild"
+},
+"su-pending": {
+"dark": "comparison/design-vs-app/signup/app/47-su-pending-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/47-su-pending-375.png",
+"no": 47,
+"verdict": "Rebuild"
+},
+"su-photo-sheet": {
+"dark": "comparison/design-vs-app/signup/app/30-su-photo-sheet-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/30-su-photo-sheet-375.png",
+"no": 30,
+"verdict": "New"
+},
+"su-proof": {
+"dark": "comparison/design-vs-app/signup/app/40-su-proof-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/40-su-proof-375.png",
+"no": 40,
+"verdict": "Rebuild"
+},
+"su-proof-camera": {
+"dark": "comparison/design-vs-app/signup/app/41-su-proof-camera-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/41-su-proof-camera-375.png",
+"no": 41,
+"verdict": "Extend"
+},
+"su-proof-review": {
+"dark": "comparison/design-vs-app/signup/app/42-su-proof-review-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/42-su-proof-review-375.png",
+"no": 42,
+"verdict": "Extend"
+},
+"su-rejected": {
+"dark": "comparison/design-vs-app/signup/app/48-su-rejected-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/48-su-rejected-375.png",
+"no": 48,
+"verdict": "Rebuild"
+},
+"su-role": {
+"dark": "comparison/design-vs-app/signup/app/21-su-role-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/21-su-role-375.png",
+"no": 21,
+"verdict": "New"
+},
+"su-staff": {
+"dark": "comparison/design-vs-app/signup/app/23-su-staff-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/23-su-staff-375.png",
+"no": 23,
+"verdict": "New"
+},
+"su-staff-email": {
+"dark": "comparison/design-vs-app/signup/app/55-su-staff-email-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/55-su-staff-email-375.png",
+"no": 55,
+"verdict": "New"
+},
+"su-staff-email-expired": {
+"dark": "comparison/design-vs-app/signup/app/56-su-staff-email-expired-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/56-su-staff-email-expired-375.png",
+"no": 56,
+"verdict": "New"
+},
+"su-terms": {
+"dark": "comparison/design-vs-app/signup/app/39-su-terms-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/39-su-terms-375.png",
+"no": 39,
+"verdict": "New"
+},
+"su-under16": {
+"dark": "comparison/design-vs-app/signup/app/52-su-under16-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/52-su-under16-375.png",
+"no": 52,
+"verdict": "New"
+},
+"su-under18": {
+"dark": "comparison/design-vs-app/signup/app/44-su-under18-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/44-su-under18-375.png",
+"no": 44,
+"verdict": "New"
+},
+"su-vouch-declined": {
+"dark": "comparison/design-vs-app/signup/app/54-su-vouch-declined-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/54-su-vouch-declined-375.png",
+"no": 54,
+"verdict": "New"
+},
+"su-vouch-pick": {
+"dark": "comparison/design-vs-app/signup/app/43-su-vouch-pick-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/43-su-vouch-pick-375.png",
+"no": 43,
+"verdict": "New"
+},
+"su-vouch-wait": {
+"dark": "comparison/design-vs-app/signup/app/53-su-vouch-wait-375-dark.png",
+"how": "the row was checked by eye",
+"light": "comparison/design-vs-app/signup/app/53-su-vouch-wait-375.png",
+"no": 53,
+"verdict": "New"
+},
+"timetable-day": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-012.jpg",
+"no": 340,
+"verdict": "Rebuild"
+},
+"timetable-exams": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-012.jpg",
+"no": 379,
+"verdict": "Rebuild"
+},
+"timetable-week": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/F-012.jpg",
+"no": 346,
+"verdict": "Rebuild"
+},
+"voice-locked": {
+"dark": null,
+"how": "matched by app screen name, score 0.65",
+"light": "comparison/phone-7way/shots/D-087.jpg",
+"no": 302,
+"verdict": "Rebuild"
+}
+}
