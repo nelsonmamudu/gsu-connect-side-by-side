@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <title>GSU Connect side by side</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='4' width='11' height='24' rx='3' fill='%230a7a4f'/%3E%3Crect x='18' y='4' width='11' height='24' rx='3' fill='%2314181c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="app.css">
@@ -15,7 +15,11 @@
   <button type="button" id="openNav" class="btn">Topics</button>
   <p id="barTitle">GSU Connect side by side</p>
 </header>
-<div id="size" role="group" aria-label="Screen size"></div>
+<div id="size" role="group" aria-label="Screen size and theme">
+  <button type="button" id="theme" class="btn">Dark</button>
+  <button type="button" id="smaller" class="btn" aria-label="Smaller screens">−</button>
+  <button type="button" id="bigger" class="btn" aria-label="Bigger screens">+</button>
+</div>
 <nav id="nav" aria-label="Topics">
   <div class="navhead">
     <p class="brand">GSU Connect side by side</p>
@@ -32,12 +36,12 @@
 </nav>
 <main id="main" tabindex="-1">
   <div id="controls"></div>
-  <p class="tip">Tap any screen to enlarge it. Use + for bigger columns, then slide sideways.</p>
+  <p class="tip">Tap any screen to enlarge it. Use + for bigger screens. Scroll sideways when they do not fit.</p>
   <div id="page"><p class="wait">Loading the screens…</p></div>
 </main>
 <dialog id="viewer" aria-label="Full-size screens">
   <div class="vtop"><div id="flip" role="group" aria-label="Which app to show"></div>
-    <button type="button" id="closeViewer" class="btn dark">Close</button></div>
+    <button type="button" id="closeViewer" class="btn ondark">Close</button></div>
   <div id="panes"></div>
 </dialog>
 <noscript><p class="wait">This page needs JavaScript to show the screens.</p></noscript>
