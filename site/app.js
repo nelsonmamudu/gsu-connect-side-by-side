@@ -44,7 +44,7 @@ const label = (a, s) => (a === MINE ? data.names[s] : /^v\d+$/.test(s) ? `Still 
 // one exists (data.dark.swap); for the six apps the dark screens are separate captures, so a
 // cell shows its dark captures when it has any (data.dark.subset) and its light screens otherwise.
 const hasSwap = (a, s) => dark && !!swap[a] && swap[a].has(s);
-const src = (size, a, s) => `i/${hasSwap(a, s) ? 'd/' : ''}${size}/${a.toLowerCase()}/${s}.webp?v=8`;
+const src = (size, a, s) => `i/${hasSwap(a, s) ? 'd/' : ''}${size}/${a.toLowerCase()}/${s}.webp?v=9`;
 function cellList(step, a) {
   let list = (step.c[a] || []).filter((s) => s !== null && passes(a, s));
   if (dark && sub[a]) { const d = list.filter((s) => sub[a].has(s)); if (d.length) list = d; }
