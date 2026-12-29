@@ -1,0 +1,36 @@
+name: Publish pass 8
+on:
+  push:
+    paths:
+      - .github/workflows/publish-pass8.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Apply chapter 03 pass 8 data patch
+        run: |
+          curl -fsSL -o /tmp/p8.patch "https://raw.githubusercontent.com/nelsonmamudu/GSU-Connect/11422ff69b83ad56b1595f674a11f2bc7d2a06f7/comparison/side-by-side/feed-chapter03-pass8.patch"
+          git apply --check /tmp/p8.patch
+          git apply /tmp/p8.patch
+      - name: Swap PDF to v232
+        run: |
+          curl -fsSL -o "site/pdf/Design against the app.pdf" "https://drive.usercontent.google.com/download?id=1tNLYaHYkSHFxLvPcO7hKIrdsvcX4KCJS&export=download&confirm=t"
+          echo "fad7071984d4ccd374975b5e2f0fe041  site/pdf/Design against the app.pdf" | md5sum -c -
+      - name: Bump image version to 9 and remove this workflow
+        run: |
+          sed -i 's/webp?v=8`/webp?v=9`/' site/app.js
+          grep -q 'webp?v=9' site/app.js
+          git rm -q .github/workflows/publish-pass8.yml
+      - name: Commit and push
+        run: |
+          git config user.name "nelsongmamudu"
+          git config user.email "nelsongmamudu@gmail.com"
+          git add -A
+          git commit -m "Publish Chapter 03 pass 8: patch data.json, PDF v232, image version v9"
+          git push origin HEAD:main
